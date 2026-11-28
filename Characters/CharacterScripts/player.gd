@@ -6,6 +6,14 @@ const SPEED = 300
 
 const full_hp: int = 100
 
+const KIAN_TEXTURE = "res://Objects/ObjectImages/kian.png"
+
+const MODIAL_TEXTURE = "res://Objects/ObjectImages/mondial.png"
+
+const POWDER_TEXTURE = "res://Objects/ObjectImages/powder.png"
+
+const FILTER_TEXTURE = "res://Objects/ObjectImages/filter.png"
+
 var animated_sprite: AnimatedSprite2D
 
 var hp_bar: ColorRect
@@ -15,6 +23,76 @@ var player_sprite: Sprite2D
 var direction: String
 
 var incapacitated: bool
+
+var kian_container: ColorRect
+
+var modial_container: ColorRect
+
+var powder_container: ColorRect
+
+var filter_container: ColorRect
+
+var kian_sprite: TextureRect
+
+var modial_sprite: TextureRect
+
+var powder_sprite: TextureRect
+
+var filter_sprite: TextureRect
+
+
+
+func setup_item_sprites() -> void:
+
+	kian_sprite = create_item_sprite(kian_container, KIAN_TEXTURE)
+
+	kian_sprite.z_index = 10
+
+	modial_sprite = create_item_sprite(modial_container, MODIAL_TEXTURE)
+
+	modial_sprite.z_index = 10
+
+	powder_sprite = create_item_sprite(powder_container, POWDER_TEXTURE)
+
+	powder_sprite.z_index = 10
+
+	filter_sprite = create_item_sprite(filter_container, FILTER_TEXTURE)
+
+	filter_sprite.z_index = 10
+
+
+
+func create_item_sprite(container: ColorRect, texture_path: String) -> TextureRect:
+	
+	var texture_rect = TextureRect.new()
+	
+	texture_rect.texture = load(texture_path)
+	
+	texture_rect.visible = false
+	
+	texture_rect.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
+	
+	texture_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	
+	texture_rect.position = Vector2.ZERO
+	
+	texture_rect.size = container.size
+	
+	container.add_child(texture_rect)
+	
+	return texture_rect
+
+
+
+func manege_items() -> void:
+	
+	kian_sprite.visible = Memory.kian_found
+	
+	modial_sprite.visible = Memory.mondial_found
+	
+	powder_sprite.visible = Memory.powder_found
+	
+	filter_sprite.visible = Memory.filter_found
 
 
 
@@ -42,27 +120,29 @@ func move() -> void:
 
 
 
-func _physics_process(_delta: float) -> void:
-
-	move()
-
-	move_and_slide()
-
-
-
-func chose_sprite() -> void:
-	
-	player_sprite.texture = load("res://Characters/CharacterImages/Guigui-chan/Guigui-chanSpriteSheet.png")
-
-
-
 func _ready() -> void:
-	
+
 	incapacitated = false
 	
 	player_sprite = $PlayerSprite
-	
+
 	animated_sprite = $PlayerAnimatedSprite
+
+	kian_container = $Items/KianConteiner
+	
+	kian_container.z_index = 9
+
+	modial_container = $Items/ModialConteiner
+	
+	modial_container.z_index = 9
+
+	powder_container = $Items/PowderConteiner
+	
+	powder_container.z_index = 9
+
+	filter_container = $Items/FilterConteiner
+	
+	filter_container.z_index = 9
 	
 	hp_bar = $HP/Current
 	
@@ -71,10 +151,28 @@ func _ready() -> void:
 	update_health_bar()
 	
 	direction = "down"
-	
+
 	z_index = 1
 	
+	setup_item_sprites()
+	
 	Memory.player = self
+
+
+
+func _physics_process(_delta: float) -> void:
+
+	move()
+	
+	manege_items()
+
+	move_and_slide()
+
+
+
+func chose_sprite() -> void:
+	
+	player_sprite.texture = load("res://Characters/CharacterImages/Guigui-chan/Guigui-chanSpriteSheet.png")
 
 
 

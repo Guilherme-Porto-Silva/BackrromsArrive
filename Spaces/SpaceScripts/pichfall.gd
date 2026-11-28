@@ -12,12 +12,6 @@ func _ready() -> void:
 
 
 
-func _process(delta: float) -> void:
-	
-	pass
-
-
-
 func _on_hole_area_body_entered(body: Node2D) -> void:
 	
 	if body.is_in_group("players"):
@@ -45,3 +39,9 @@ func _on_circular_pitchfall_body_entered(body: Node2D) -> void:
 		TREE.change_scene_to_file(scene)
 
 		Memory.reset()
+
+
+
+func dropout(body: Node2D) -> void:
+
+	_on_circular_pitchfall_body_entered(body)

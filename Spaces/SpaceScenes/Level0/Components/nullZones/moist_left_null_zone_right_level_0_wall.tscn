@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c1tipko1fomhi" path="res://Spaces/SpaceImages/Level0/level0nullWall.png" id="2_iv1u7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dw882"]
-size = Vector2(530, 419)
+size = Vector2(512, 94)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
 size = Vector2(414, 330)
@@ -24,7 +24,7 @@ position = Vector2(208, 8)
 texture = ExtResource("2_iv1u7")
 
 [node name="FisicalCollision" type="CollisionShape2D" parent="." unique_id=968692712]
-position = Vector2(-255, 6.5)
+position = Vector2(-264, 169)
 shape = SubResource("RectangleShape2D_dw882")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1791883273]

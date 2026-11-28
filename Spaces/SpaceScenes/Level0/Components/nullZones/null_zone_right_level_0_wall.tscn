@@ -11,6 +11,7 @@ size = Vector2(448, 80)
 size = Vector2(398, 392)
 
 [node name="nullZoneRightLevel0wall" type="StaticBody2D" unique_id=199985938]
+scale = Vector2(1.15, 1.15)
 script = ExtResource("1_eylf0")
 
 [node name="left" type="Sprite2D" parent="." unique_id=698525613]

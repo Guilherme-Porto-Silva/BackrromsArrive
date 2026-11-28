@@ -523,3 +523,30 @@ frame_progress = 0.7204881
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=827537562]
 libraries/ = SubResource("AnimationLibrary_ln1rf")
+
+[node name="Items" type="Node2D" parent="." unique_id=1336468854]
+position = Vector2(0, 584)
+
+[node name="KianConteiner" type="ColorRect" parent="Items" unique_id=1108527595]
+offset_left = 24.0
+offset_right = 64.0
+offset_bottom = 40.0
+color = Color(0.7411765, 1, 1, 1)
+
+[node name="ModialConteiner" type="ColorRect" parent="Items" unique_id=444708242]
+offset_left = -132.0
+offset_right = -92.0
+offset_bottom = 40.0
+color = Color(0.7411765, 1, 1, 1)
+
+[node name="PowderConteiner" type="ColorRect" parent="Items" unique_id=256287083]
+offset_left = -64.0
+offset_right = -24.0
+offset_bottom = 40.0
+color = Color(0.7411765, 1, 1, 1)
+
+[node name="FilterConteiner" type="ColorRect" parent="Items" unique_id=1988906373]
+offset_left = 92.0
+offset_right = 132.0
+offset_bottom = 40.0
+color = Color(0.7411765, 1, 1, 1)

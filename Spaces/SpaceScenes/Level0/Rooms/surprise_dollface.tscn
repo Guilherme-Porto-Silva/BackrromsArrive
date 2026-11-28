@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dct4ywc51qnc6"]
+
+[ext_resource type="Texture2D" uid="uid://cvejwopeqka4h" path="res://Spaces/SpaceImages/Level0/gray-carpet.jpg" id="2_yf45o"]
+[ext_resource type="PackedScene" uid="uid://cpmhig7muorif" path="res://Spaces/SpaceScenes/Level0/Components/nullZones/null_zone_right_level_0_wall.tscn" id="3_5ft7i"]
+[ext_resource type="PackedScene" uid="uid://sewjfvrismom" path="res://Spaces/SpaceScenes/Level0/Components/frontways_level_0_wall.tscn" id="4_cubjp"]
+[ext_resource type="PackedScene" uid="uid://umokqs2di0ue" path="res://Spaces/SpaceScenes/Level0/Components/sideways_level_0_wall.tscn" id="5_640sm"]
+[ext_resource type="PackedScene" uid="uid://bu1nfypaxmvs2" path="res://Spaces/SpaceScenes/door.tscn" id="7_bsvd5"]
+[ext_resource type="PackedScene" uid="uid://d0y1areqq3jn1" path="res://Characters/CharacterScenes/Enemies/Dollface.tscn" id="7_gt65w"]
+[ext_resource type="PackedScene" uid="uid://bnnw1fuslexmr" path="res://Characters/CharacterScenes/Player.tscn" id="8_kye0m"]
+[ext_resource type="PackedScene" uid="uid://cxyq2r0qqlixm" path="res://Objects/ObjectScenes/Mondial.tscn" id="9_yf45o"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_5c1j0"]
+vertices = PackedVector2Array(605, 639, 899.7031, 696.84375, -766.96875, 672.1406, 584.5, 639.25, 565, -565.75, 565, 143, 478.21875, -163.15625, 478.21875, -201.5625, 605, 143, 858.27344, -757.8906, 605, 217, 605, -682, -763.02344, -741.10156, 565, -682, 142, -259, 142, -565.75, 341.7422, -201.5625, 565, -601, 142, -601, 142, -681, 102, -681, 341.7422, -199, -565, -199, 102, -259, -565, -279, -605, -279, -605, 143, -565, 143, -565, -163.75, 341.7422, -163.75, 341.7422, -163.15625, 565, 217, 565, 604, -565, 604, -565, 220, -565, 642, -565, 639.25, 584.5, 639, -605, 642, -605, 220)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(8, 9, 1, 10), PackedInt32Array(9, 8, 11), PackedInt32Array(12, 9, 11, 13), PackedInt32Array(14, 15, 4, 7, 16), PackedInt32Array(13, 17, 18, 19), PackedInt32Array(12, 13, 19, 20), PackedInt32Array(14, 16, 21, 22, 23), PackedInt32Array(23, 22, 24, 20), PackedInt32Array(12, 20, 24, 25), PackedInt32Array(2, 12, 25, 26), PackedInt32Array(27, 28, 29, 30), PackedInt32Array(31, 32, 33, 34), PackedInt32Array(35, 36, 3), PackedInt32Array(3, 37, 0), PackedInt32Array(35, 3, 2), PackedInt32Array(38, 35, 2), PackedInt32Array(39, 38, 2), PackedInt32Array(39, 2, 26), PackedInt32Array(34, 39, 26, 27, 31), PackedInt32Array(31, 27, 30, 6, 5), PackedInt32Array(31, 5, 8, 10), PackedInt32Array(10, 1, 0)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-773, -751, 868, -768, 910, 707, -777, 682)])
+
+[node name="SurpriseDollface" type="Node2D" unique_id=1497240228]
+
+[node name="Ground" type="Sprite2D" parent="." unique_id=155884417]
+position = Vector2(-2.4999657, 27.425964)
+scale = Vector2(0.6561876, 0.6013712)
+texture = ExtResource("2_yf45o")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1022562056]
+navigation_polygon = SubResource("NavigationPolygon_5c1j0")
+
+[node name="secret_room" type="Node2D" parent="NavigationRegion2D" unique_id=716492058]
+position = Vector2(0, -95)
+
+[node name="FrontwaysLevel0wall" parent="NavigationRegion2D/secret_room" unique_id=783276937 instance=ExtResource("4_cubjp")]
+position = Vector2(464.99997, -528.99994)
+
+[node name="SidewaysLevel0wall" parent="NavigationRegion2D/secret_room" unique_id=801993327 instance=ExtResource("5_640sm")]
+position = Vector2(585, -376)
+
+[node name="FrontwaysLevel0wall2" parent="NavigationRegion2D/secret_room" unique_id=1589901663 instance=ExtResource("4_cubjp")]
+position = Vector2(242.99998, -529.00006)
+
+[node name="SidewaysLevel0wall2" parent="NavigationRegion2D/secret_room" unique_id=1402692359 instance=ExtResource("5_640sm")]
+position = Vector2(122, -375)
+
+[node name="SidewaysLevel0wall" parent="NavigationRegion2D" unique_id=290291169 instance=ExtResource("5_640sm")]
+position = Vector2(585, -68)
+
+[node name="SidewaysLevel0wall2" parent="NavigationRegion2D" unique_id=217649784 instance=ExtResource("5_640sm")]
+position = Vector2(585, 428)
+
+[node name="FrontwaysLevel0wall" parent="NavigationRegion2D" unique_id=878693373 instance=ExtResource("4_cubjp")]
+position = Vector2(464.99997, 581.00006)
+
+[node name="FrontwaysLevel0wall2" parent="NavigationRegion2D" unique_id=1282881765 instance=ExtResource("4_cubjp")]
+position = Vector2(243.99998, 580.99994)
+
+[node name="FrontwaysLevel0wall3" parent="NavigationRegion2D" unique_id=159326922 instance=ExtResource("4_cubjp")]
+position = Vector2(22.999998, 581.00006)
+
+[node name="FrontwaysLevel0wall4" parent="NavigationRegion2D" unique_id=753233409 instance=ExtResource("4_cubjp")]
+position = Vector2(-21.999996, 581.0001)
+
+[node name="FrontwaysLevel0wall5" parent="NavigationRegion2D" unique_id=1070443179 instance=ExtResource("4_cubjp")]
+position = Vector2(-242.99998, 580.9999)
+
+[node name="FrontwaysLevel0wall6" parent="NavigationRegion2D" unique_id=540359413 instance=ExtResource("4_cubjp")]
+position = Vector2(-463.99997, 581.0001)
+
+[node name="SidewaysLevel0wall3" parent="NavigationRegion2D" unique_id=456284535 instance=ExtResource("5_640sm")]
+position = Vector2(-585, 431)
+
+[node name="SidewaysLevel0wall4" parent="NavigationRegion2D" unique_id=256937186 instance=ExtResource("5_640sm")]
+position = Vector2(-585, -68)
+
+[node name="FrontwaysLevel0wall7" parent="NavigationRegion2D" unique_id=537852056 instance=ExtResource("4_cubjp")]
+position = Vector2(20.999992, -221.99998)
+
+[node name="FrontwaysLevel0wall8" parent="NavigationRegion2D" unique_id=1031033379 instance=ExtResource("4_cubjp")]
+position = Vector2(-228.99998, -221.99998)
+scale = Vector2(0.15, 0.1)
+
+[node name="FrontwaysLevel0wall9" parent="NavigationRegion2D" unique_id=129297902 instance=ExtResource("4_cubjp")]
+position = Vector2(-462.99997, -221.99998)
+
+[node name="FrontwaysLevel0wall10" parent="NavigationRegion2D" unique_id=38200376 instance=ExtResource("4_cubjp")]
+position = Vector2(241.99998, -221.99998)
+
+[node name="nullZoneRightLevel0wall" parent="NavigationRegion2D" unique_id=199985938 instance=ExtResource("3_5ft7i")]
+position = Vector2(468.99997, -221)
+scale = Vector2(0.26, 0.23)
+
+[node name="Dollface" parent="." unique_id=1084668826 instance=ExtResource("7_gt65w")]
+position = Vector2(392, -358)
+
+[node name="Mondial" parent="." unique_id=697734525 instance=ExtResource("9_yf45o")]
+position = Vector2(222.99998, -402.99997)
+scale = Vector2(0.2, 0.2)
+
+[node name="LeftDoor" parent="." unique_id=555525988 instance=ExtResource("7_bsvd5")]
+position = Vector2(-620, 177)
+
+[node name="RightDoor" parent="." unique_id=204474352 instance=ExtResource("7_bsvd5")]
+position = Vector2(613, 189)
+
+[node name="Player" parent="." unique_id=656459508 instance=ExtResource("8_kye0m")]
+position = Vector2(284, 316)

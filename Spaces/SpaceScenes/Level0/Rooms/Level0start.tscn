@@ -33,27 +33,35 @@ navigation_polygon = SubResource("NavigationPolygon_iecx3")
 
 [node name="rightInvisibleWall" parent="NavigationRegion2D" unique_id=1007167390 instance=ExtResource("3_c6g2w")]
 position = Vector2(514, 501)
+scale = Vector2(0.2, 0.2)
 
 [node name="leftInvisibleWall" parent="NavigationRegion2D" unique_id=1204365447 instance=ExtResource("3_c6g2w")]
 position = Vector2(-174.00002, 502)
+scale = Vector2(0.2, 0.2)
 
 [node name="rightBottomSidewaysWall" parent="NavigationRegion2D" unique_id=1513268429 instance=ExtResource("4_ipp2t")]
 position = Vector2(740, 560)
+scale = Vector2(1.5, 1.5)
 
 [node name="leftBottomSidewaysWall" parent="NavigationRegion2D" unique_id=644768385 instance=ExtResource("4_ipp2t")]
 position = Vector2(-391, 570)
+scale = Vector2(1.5, 1.5)
 
 [node name="rightTopSidewaysWall" parent="NavigationRegion2D" unique_id=1746380673 instance=ExtResource("4_ipp2t")]
 position = Vector2(741, 1)
+scale = Vector2(1.5, 1.5)
 
 [node name="leftTopSidewaysWall" parent="NavigationRegion2D" unique_id=801993327 instance=ExtResource("4_ipp2t")]
 position = Vector2(-388, 27)
+scale = Vector2(1.5, 1.5)
 
 [node name="rightFrontwaysWall" parent="NavigationRegion2D" unique_id=1864200352 instance=ExtResource("3_c6g2w")]
 position = Vector2(513, -179)
+scale = Vector2(0.2, 0.2)
 
 [node name="leftFrontwaysWall" parent="NavigationRegion2D" unique_id=783276937 instance=ExtResource("3_c6g2w")]
 position = Vector2(-157.00002, -183)
+scale = Vector2(0.2, 0.2)
 
 [node name="Door" parent="." unique_id=555525988 instance=ExtResource("6_l0l0i")]
 position = Vector2(-27, 385)
@@ -123,24 +131,32 @@ texture = ExtResource("1_portu")
 
 [node name="outsideLeftUpSidewaysLevel0wall" parent="." unique_id=1892708193 instance=ExtResource("4_ipp2t")]
 position = Vector2(10, -286)
+scale = Vector2(1.5, 2.25)
 
 [node name="outsideLeftDownSidewaysLevel0wall2" parent="." unique_id=549410630 instance=ExtResource("4_ipp2t")]
-position = Vector2(9, 1028)
+position = Vector2(9, 1027)
+scale = Vector2(1.5, 2.25)
 
 [node name="outsideRightUpSidewaysLevel0wall2" parent="." unique_id=1672918646 instance=ExtResource("4_ipp2t")]
 position = Vector2(1142, -296)
+scale = Vector2(1.5, 2.25)
 
 [node name="outsideRightDownSidewaysLevel0wall3" parent="." unique_id=499437751 instance=ExtResource("4_ipp2t")]
 position = Vector2(1141, 1043)
+scale = Vector2(1.5, 2.25)
 
 [node name="outsideTopLeftFrontwaysLevel0wall" parent="." unique_id=426953839 instance=ExtResource("3_c6g2w")]
 position = Vector2(-222.99998, -94.99999)
+scale = Vector2(0.2, 0.2)
 
 [node name="outsideTopRightFrontwaysLevel0wall" parent="." unique_id=1088265463 instance=ExtResource("3_c6g2w")]
 position = Vector2(1374, -92)
+scale = Vector2(0.2, 0.2)
 
 [node name="outsideBottomLeftFrontwaysLevel0wall" parent="." unique_id=697150942 instance=ExtResource("3_c6g2w")]
 position = Vector2(-222.99997, 586.99994)
+scale = Vector2(0.2, 0.2)
 
 [node name="outsideBottomRightFrontwaysLevel0wall" parent="." unique_id=879164872 instance=ExtResource("3_c6g2w")]
 position = Vector2(1374, 589.99994)
+scale = Vector2(0.2, 0.2)

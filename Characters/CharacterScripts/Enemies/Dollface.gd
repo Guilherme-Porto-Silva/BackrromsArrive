@@ -28,9 +28,13 @@ var acceleration: float = 600.0
 
 var lookahead_distance: float = 10.0
 
+var sprite: Sprite2D
+
 
 
 func _ready() -> void:
+	
+	sprite = $DollfaceSprite
 	
 	seeing_player = false
 	
@@ -43,21 +47,19 @@ func _ready() -> void:
 	vision_area = $DollfaceVisionArea
 	
 	vision_colision = $DollfaceVisionArea/VisionCollision
-	
+
 	ray_cast = $DollfaceRayCast2D
 	
 	ray_cast.add_exception(self)
-	
+
 	timer_ataque = $DollfaceAttackTimer
 	
 	timer_ataque.wait_time = attack_cooldown
 	
 	timer_ataque.one_shot = true
-	
-	
-	
-	nav_agent = $DollfaceNavigationAgent
 
+	nav_agent = $DollfaceNavigationAgent
+	
 	nav_agent.avoidance_enabled = true
 	
 	nav_agent.max_speed = speed
@@ -67,12 +69,16 @@ func _ready() -> void:
 	nav_agent.path_desired_distance = 8.0
 	
 	nav_agent.target_desired_distance = 1
-
+	
 	nav_agent.avoidance_layers = 1
+		
+	await get_tree().create_timer(1).timeout
+
+	rotate_vision(Memory.player.global_position)
 
 
 
-func _physics_process(delta: float) -> void:
+func chose_if_chase_player(delta: float) -> void:
 	
 	if seeing_player and not knows_player_position:
 		
@@ -88,9 +94,9 @@ func _physics_process(delta: float) -> void:
 		
 		velocity = velocity.move_toward(Vector2.ZERO, acceleration * delta)
 
-	manege_rotation()
-	
-	move_and_slide()
+
+
+func chose_if_atack_player() -> void:
 	
 	if near:
 		
@@ -99,6 +105,38 @@ func _physics_process(delta: float) -> void:
 		if timer_ataque.is_stopped():
 		
 			attack_player()
+
+
+
+func manege_z_index() -> void:
+	
+	if Memory.player != null:
+	
+		if position.y > Memory.player.position.y:
+			
+			z_index = Memory.player.z_index + 1
+			
+			sprite.z_index = z_index + 1
+		
+		else:
+			
+			z_index = Memory.player.z_index - 1
+			
+			sprite.z_index = z_index - 1
+
+
+
+func _physics_process(delta: float) -> void:
+	
+	chose_if_chase_player(delta)
+
+	manege_rotation()
+	
+	chose_if_atack_player()
+	
+	manege_z_index()
+	
+	move_and_slide()
 
 
 
@@ -225,6 +263,8 @@ func attack_player() -> void:
 	Memory.player.damage(damage)
 	
 	timer_ataque.start()
+	
+	knows_player_position = true
 
 
 

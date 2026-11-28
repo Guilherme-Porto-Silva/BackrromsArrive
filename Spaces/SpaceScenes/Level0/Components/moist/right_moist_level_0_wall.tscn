@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://fsawxnt7e6u1" path="res://Spaces/SpaceImages/Level0/moistLevel0wallpaper.png" id="3_cabdx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dw882"]
-size = Vector2(2078, 239)
+size = Vector2(2078, 151)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
 size = Vector2(2032, 764)
@@ -24,7 +24,7 @@ scale = Vector2(1.0456499, 1.0075108)
 texture = ExtResource("3_cabdx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2080054982]
-position = Vector2(-72, 347.5)
+position = Vector2(-72, 391.5)
 shape = SubResource("RectangleShape2D_dw882")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1973129763]

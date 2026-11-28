@@ -7,18 +7,24 @@ var near: bool
 func _ready() -> void:
 	
 	near = false
+	
+	z_index = 0
 
 
 
-func _process(delta: float) -> void:
-		
-	if Memory.player.global_position.y < (global_position.y + 100):
+func manege_z_index() -> void:
+	
+	if Memory.player.global_position.y < global_position.y:
 		
 		z_index = 2
 		
 	else:
 		
 		z_index = 0
+
+
+
+func manege_modulate_a() -> void:
 	
 	if near:
 		
@@ -27,6 +33,14 @@ func _process(delta: float) -> void:
 	else:
 		
 		modulate.a = 1
+
+
+
+func _process(delta: float) -> void:
+	
+	manege_z_index()
+	
+	manege_modulate_a()
 
 
 

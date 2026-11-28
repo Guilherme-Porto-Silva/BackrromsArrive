@@ -1,16 +1,16 @@
 extends Node
 
-var player: Player
+var player: CharacterBody2D
 
-@export var kian_found: bool
+var kian_found: bool
 
-@export var mondial_found: bool
+var mondial_found: bool
 
-@export var powder_found: bool
+var powder_found: bool
 
-@export var teacup_found: bool
+var filter_found: bool
 
-@export var player_hp: int
+var player_hp: int
 
 
 
@@ -22,4 +22,4 @@ func reset () -> void:
 	
 	Memory.powder_found = false
 	
-	Memory.teacup_found = false
+	Memory.filter_found = false

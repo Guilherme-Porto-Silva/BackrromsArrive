@@ -8,7 +8,7 @@ func play() -> void:
 	
 	Memory.powder_found = false
 	
-	Memory.teacup_found = false
+	Memory.filter_found = false
 	
 	get_tree().change_scene_to_file("res://Spaces/SpaceScenes/Level0/Rooms/Level0start.tscn")
 

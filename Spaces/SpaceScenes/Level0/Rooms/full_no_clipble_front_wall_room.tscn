@@ -44,8 +44,8 @@ top_level = true
 position = Vector2(244, -189)
 
 [node name="secret_room_floor" type="Sprite2D" parent="top_secret_area" unique_id=861348435]
-position = Vector2(248.5, -173.5)
-scale = Vector2(0.22305389, 0.15518963)
+position = Vector2(248.5, -74.5)
+scale = Vector2(0.22305389, 0.25399202)
 texture = ExtResource("1_8qu7m")
 
 [node name="topSecretRoom" type="Area2D" parent="top_secret_area" unique_id=898502480]
@@ -71,7 +71,7 @@ position = Vector2(481, -29.999998)
 position = Vector2(18, -27)
 
 [node name="Door" type="Sprite2D" parent="." unique_id=1718518883]
-position = Vector2(21.999996, 385.9999)
+position = Vector2(19.999996, 385.9999)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("9_eqa63")
 
@@ -86,10 +86,12 @@ navigation_polygon = SubResource("NavigationPolygon_5c1j0")
 
 [node name="moistLeftNullZoneRightLevel0wall" parent="NavigationRegion2D" unique_id=967988161 instance=ExtResource("2_g85lf")]
 z_index = 20
-position = Vector2(261, 85)
+position = Vector2(261, 92.00001)
+scale = Vector2(0.5, 0.45)
 
 [node name="FrontwaysLevel0wall" parent="NavigationRegion2D" unique_id=783276937 instance=ExtResource("3_0qqme")]
 position = Vector2(692.99994, 92.99999)
+scale = Vector2(0.2, 0.2)
 
 [node name="LeftMoistLevel0wall" parent="NavigationRegion2D" unique_id=1185216262 instance=ExtResource("4_a3a6e")]
 position = Vector2(1146, 91)
@@ -114,16 +116,20 @@ position = Vector2(1404, 598)
 position = Vector2(1404, 986)
 
 [node name="FrontwaysLevel0wall2" parent="NavigationRegion2D" unique_id=665787065 instance=ExtResource("3_0qqme")]
-position = Vector2(232.99998, 1091.9999)
+position = Vector2(232.99998, 1095.9999)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall3" parent="NavigationRegion2D" unique_id=1783950526 instance=ExtResource("3_0qqme")]
-position = Vector2(660, 1092.0001)
+position = Vector2(660, 1096.0004)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall4" parent="NavigationRegion2D" unique_id=752040264 instance=ExtResource("3_0qqme")]
-position = Vector2(731.00006, 1091.9999)
+position = Vector2(731, 1095.9999)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall5" parent="NavigationRegion2D" unique_id=1983314715 instance=ExtResource("3_0qqme")]
-position = Vector2(1174, 1092.0004)
+position = Vector2(1174, 1096.0004)
+scale = Vector2(0.2, 0.2)
 
 [connection signal="body_entered" from="top_secret_area/topSecretRoom" to="top_secret_area" method="touch"]
 [connection signal="body_exited" from="top_secret_area/topSecretRoom" to="top_secret_area" method="untouch"]

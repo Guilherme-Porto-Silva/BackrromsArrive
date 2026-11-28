@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dgk3rggpmxki0" path="res://Spaces/SpaceImages/rightPointedDoor.png" id="5_5mng7"]
 [ext_resource type="PackedScene" uid="uid://umokqs2di0ue" path="res://Spaces/SpaceScenes/Level0/Components/sideways_level_0_wall.tscn" id="6_yhmam"]
 [ext_resource type="PackedScene" uid="uid://sewjfvrismom" path="res://Spaces/SpaceScenes/Level0/Components/frontways_level_0_wall.tscn" id="7_i3te0"]
-[ext_resource type="PackedScene" uid="uid://cpmhig7muorif" path="res://Spaces/SpaceScenes/Level0/Components/nullZones/null_zone_right_level_0_wall.tscn" id="8_i3te0"]
+[ext_resource type="PackedScene" uid="uid://dvrwbnq1e5xve" path="res://Objects/ObjectScenes/Powder.tscn" id="8_i3te0"]
 
 [node name="HoledDoorRoom" type="Node2D" unique_id=145884881]
 
@@ -178,48 +178,61 @@ scale = Vector2(0.18, 0.18)
 texture = ExtResource("5_5mng7")
 
 [node name="SidewaysLevel0wall" parent="." unique_id=801993327 instance=ExtResource("6_yhmam")]
-position = Vector2(-1036, -347)
-scale = Vector2(1, 2)
+position = Vector2(-1038, -427.00003)
+scale = Vector2(1, 2.55)
 
 [node name="SidewaysLevel0wall2" parent="." unique_id=1519662033 instance=ExtResource("6_yhmam")]
-position = Vector2(-1037, 352)
-scale = Vector2(1, 2)
+position = Vector2(-1037, 359)
+scale = Vector2(1, 2.05)
 
 [node name="SidewaysLevel0wall3" parent="." unique_id=1695236883 instance=ExtResource("6_yhmam")]
-position = Vector2(1036, -311)
-scale = Vector2(1, 2.5)
+position = Vector2(1036, -368)
+scale = Vector2(1, 3)
 
 [node name="SidewaysLevel0wall4" parent="." unique_id=527567511 instance=ExtResource("6_yhmam")]
-position = Vector2(1036, 311)
-scale = Vector2(1, 2.5)
+position = Vector2(1036, 230)
+scale = Vector2(1, 3)
 
 [node name="FrontwaysLevel0wall" parent="." unique_id=783276937 instance=ExtResource("7_i3te0")]
-position = Vector2(-886.99994, -678)
+position = Vector2(-846, -678)
+scale = Vector2(0.165, 0.2)
 
 [node name="FrontwaysLevel0wall2" parent="." unique_id=2109944296 instance=ExtResource("7_i3te0")]
-position = Vector2(-442.99994, -677.99976)
+position = Vector2(-441.99997, -677.9998)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall3" parent="." unique_id=113348547 instance=ExtResource("7_i3te0")]
 position = Vector2(1, -678)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall4" parent="." unique_id=1929591246 instance=ExtResource("7_i3te0")]
 position = Vector2(445, -678)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall5" parent="." unique_id=2124220760 instance=ExtResource("7_i3te0")]
-position = Vector2(888, -678)
-
-[node name="FrontwaysLevel0wall6" parent="." unique_id=1306999009 instance=ExtResource("7_i3te0")]
-position = Vector2(-886.99994, 535.0001)
+position = Vector2(850.00006, -678)
+scale = Vector2(0.165, 0.2)
 
 [node name="FrontwaysLevel0wall7" parent="." unique_id=1943250630 instance=ExtResource("7_i3te0")]
-position = Vector2(-442.99994, 535.0001)
+position = Vector2(-441.99997, 535.0002)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall9" parent="." unique_id=1278404527 instance=ExtResource("7_i3te0")]
-position = Vector2(445, 535.0001)
+position = Vector2(446.00003, 535.0002)
+scale = Vector2(0.2, 0.2)
 
 [node name="FrontwaysLevel0wall10" parent="." unique_id=1173915030 instance=ExtResource("7_i3te0")]
-position = Vector2(888, 535.0001)
+position = Vector2(845.0001, 535.0002)
+scale = Vector2(0.165, 0.2)
 
-[node name="nullZoneRightLevel0wall" parent="." unique_id=199985938 instance=ExtResource("8_i3te0")]
-position = Vector2(-26, 538)
-scale = Vector2(0.6, 0.45)
+[node name="FrontwaysLevel0wall8" parent="." unique_id=2054598426 instance=ExtResource("7_i3te0")]
+position = Vector2(0, 535)
+scale = Vector2(0.2, 0.2)
+
+[node name="Powder" parent="." unique_id=1951735317 instance=ExtResource("8_i3te0")]
+position = Vector2(-884, 570)
+scale = Vector2(0.15, 0.15)
+
+[node name="FrontwaysLevel0wall6" parent="." unique_id=1306999009 instance=ExtResource("7_i3te0")]
+position = Vector2(-838.00006, 535)
+scale = Vector2(0.17, 0.2)

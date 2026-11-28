@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpppnp6vpx0eu"]
 
-[ext_resource type="Script" uid="uid://cqv7v6ashp4mj" path="res://Spaces/SpaceScripts/pichfall.gd" id="1_amcek"]
+[ext_resource type="Script" uid="uid://cqv7v6ashp4mj" path="res://Spaces/SpaceScripts/Level0/pichfall.gd" id="1_amcek"]
 [ext_resource type="PackedScene" uid="uid://jo7lvnvqnrkq" path="res://Spaces/SpaceScenes/Level0/Components/holes/circular_pitchfall.tscn" id="2_3evu0"]
 [ext_resource type="Texture2D" uid="uid://b17lv7dbxegud" path="res://Spaces/SpaceImages/Level0/yellowGround.jpeg" id="2_fr5pr"]
 [ext_resource type="PackedScene" uid="uid://bnnw1fuslexmr" path="res://Characters/CharacterScenes/Player.tscn" id="3_vclgj"]

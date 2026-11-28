@@ -39,9 +39,3 @@ func _on_circular_pitchfall_body_entered(body: Node2D) -> void:
 		TREE.change_scene_to_file(scene)
 
 		Memory.reset()
-
-
-
-func dropout(body: Node2D) -> void:
-
-	_on_circular_pitchfall_body_entered(body)

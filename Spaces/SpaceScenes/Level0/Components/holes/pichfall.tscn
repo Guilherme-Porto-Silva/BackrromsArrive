@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://446wn8607f71"]
 
-[ext_resource type="Script" uid="uid://cqv7v6ashp4mj" path="res://Spaces/SpaceScripts/pichfall.gd" id="1_k0irl"]
+[ext_resource type="Script" uid="uid://cqv7v6ashp4mj" path="res://Spaces/SpaceScripts/Level0/pichfall.gd" id="1_k0irl"]
 [ext_resource type="Texture2D" uid="uid://c3eq5ky5agoc6" path="res://Spaces/SpaceImages/Level0/hole.png" id="2_r6t8f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]

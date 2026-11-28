@@ -28,11 +28,6 @@ position = Vector2(707, 690)
 scale = Vector2(0.70359284, 0.5)
 texture = ExtResource("1_8qu7m")
 
-[node name="Guigui-chan" parent="." unique_id=656459508 instance=ExtResource("5_g85lf")]
-visibility_layer = 4
-z_index = 1
-position = Vector2(604, 405)
-
 [node name="top_secret_area" type="Node2D" parent="." unique_id=786686176 node_paths=PackedStringArray("secret_area")]
 position = Vector2(0, 19)
 script = ExtResource("6_6qflk")
@@ -70,6 +65,11 @@ position = Vector2(481, -29.999998)
 [node name="SidewaysLevel0wall" parent="top_secret_area" unique_id=801993327 instance=ExtResource("6_0qqme")]
 position = Vector2(18, -27)
 
+[node name="Guigui-chan" parent="." unique_id=656459508 instance=ExtResource("5_g85lf")]
+visibility_layer = 4
+z_index = 1
+position = Vector2(604, 405)
+
 [node name="Door" type="Sprite2D" parent="." unique_id=1718518883]
 position = Vector2(19.999996, 385.9999)
 scale = Vector2(0.2, 0.2)
@@ -94,7 +94,7 @@ position = Vector2(692.99994, 92.99999)
 scale = Vector2(0.2, 0.2)
 
 [node name="LeftMoistLevel0wall" parent="NavigationRegion2D" unique_id=1185216262 instance=ExtResource("4_a3a6e")]
-position = Vector2(1146, 91)
+position = Vector2(1146, 99)
 scale = Vector2(0.25, 0.2)
 
 [node name="SidewaysLevel0wall" parent="NavigationRegion2D" unique_id=1871092142 instance=ExtResource("6_0qqme")]

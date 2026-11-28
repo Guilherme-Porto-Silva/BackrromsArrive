@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dcuxsadw7vqpl"]
+
+[ext_resource type="Script" uid="uid://ghtm0q3bjj6b" path="res://Spaces/SpaceScripts/Level0/special_pichfall.gd" id="1_ac0uh"]
+[ext_resource type="Texture2D" uid="uid://c3eq5ky5agoc6" path="res://Spaces/SpaceImages/Level0/hole.png" id="2_gmu27"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
+size = Vector2(444, 426)
+
+[node name="SpecialPichfall" type="Area2D" unique_id=990031902]
+script = ExtResource("1_ac0uh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=756196276]
+texture = ExtResource("2_gmu27")
+
+[node name="HoleArea" type="CollisionShape2D" parent="." unique_id=1778343973]
+position = Vector2(-1, 5)
+shape = SubResource("RectangleShape2D_5c1j0")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

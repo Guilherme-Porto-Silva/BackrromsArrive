@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://umokqs2di0ue" path="res://Spaces/SpaceScenes/Level0/Components/sideways_level_0_wall.tscn" id="6_yhmam"]
 [ext_resource type="PackedScene" uid="uid://sewjfvrismom" path="res://Spaces/SpaceScenes/Level0/Components/frontways_level_0_wall.tscn" id="7_i3te0"]
 [ext_resource type="PackedScene" uid="uid://dvrwbnq1e5xve" path="res://Objects/ObjectScenes/Powder.tscn" id="8_i3te0"]
+[ext_resource type="PackedScene" uid="uid://dcuxsadw7vqpl" path="res://Spaces/SpaceScenes/Level0/Components/holes/special_pichfall.tscn" id="9_rl2pm"]
 
 [node name="HoledDoorRoom" type="Node2D" unique_id=145884881]
 
@@ -32,7 +33,7 @@ position = Vector2(-886, 239)
 position = Vector2(-686, -469)
 
 [node name="Pichfall7" parent="." unique_id=608576204 instance=ExtResource("2_a4n6l")]
-position = Vector2(-686, 0)
+position = Vector2(95, -240)
 
 [node name="Pichfall8" parent="." unique_id=770324293 instance=ExtResource("2_a4n6l")]
 position = Vector2(-686, 457)
@@ -99,9 +100,6 @@ position = Vector2(-885, 0)
 
 [node name="Pichfall28" parent="." unique_id=1276854750 instance=ExtResource("2_a4n6l")]
 position = Vector2(98, 457)
-
-[node name="Pichfall29" parent="." unique_id=485347465 instance=ExtResource("2_a4n6l")]
-position = Vector2(98, -240)
 
 [node name="Pichfall30" parent="." unique_id=1099884620 instance=ExtResource("2_a4n6l")]
 position = Vector2(97, 239)
@@ -236,3 +234,7 @@ scale = Vector2(0.15, 0.15)
 [node name="FrontwaysLevel0wall6" parent="." unique_id=1306999009 instance=ExtResource("7_i3te0")]
 position = Vector2(-838.00006, 535)
 scale = Vector2(0.17, 0.2)
+
+[node name="SpecialPichfall" parent="." unique_id=990031902 instance=ExtResource("9_rl2pm")]
+position = Vector2(-687, 0)
+scale = Vector2(0.25, 0.25)

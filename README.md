@@ -2,7 +2,7 @@
 
 ## Ideia geral do jogo
 
-* Low top down strucute.
+* Low top down structure.
 
 * Geração procedural.
 

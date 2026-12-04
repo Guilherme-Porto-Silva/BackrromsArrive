@@ -2,18 +2,35 @@
 
 [ext_resource type="Script" uid="uid://ghtm0q3bjj6b" path="res://Spaces/SpaceScripts/Level0/special_pichfall.gd" id="1_ac0uh"]
 [ext_resource type="Texture2D" uid="uid://c3eq5ky5agoc6" path="res://Spaces/SpaceImages/Level0/hole.png" id="2_gmu27"]
+[ext_resource type="Shader" uid="uid://cjj5sktqg2hsa" path="res://Spaces/SpaceScripts/Level0/special_pichfall.gdshader" id="3_2ilcx"]
+[ext_resource type="Texture2D" uid="uid://cmx8ao5d102x7" path="res://Characters/CharacterImages/Faceling/holeFaceling.jpeg" id="4_rj4jr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
 size = Vector2(444, 426)
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_j53e2"]
+shader = ExtResource("3_2ilcx")
+shader_parameter/cycle_duration = 12.0
+shader_parameter/appear_start = 0.15
+shader_parameter/appear_end = 0.45
+shader_parameter/reveal_speed = 1.2
+shader_parameter/walk_amount = 0.12
+shader_parameter/glow = 1.4
+
 [node name="SpecialPichfall" type="Area2D" unique_id=990031902]
 script = ExtResource("1_ac0uh")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=756196276]
+[node name="HoleSprite" type="Sprite2D" parent="." unique_id=756196276]
 texture = ExtResource("2_gmu27")
 
 [node name="HoleArea" type="CollisionShape2D" parent="." unique_id=1778343973]
 position = Vector2(-1, 5)
 shape = SubResource("RectangleShape2D_5c1j0")
+
+[node name="Faceling" type="Sprite2D" parent="." unique_id=1042005567]
+material = SubResource("ShaderMaterial_j53e2")
+position = Vector2(-0.50001144, 124.200005)
+scale = Vector2(0.31933588, 0.23476563)
+texture = ExtResource("4_rj4jr")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

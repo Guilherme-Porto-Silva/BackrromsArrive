@@ -1,20 +1,9 @@
 [gd_scene format=3 uid="uid://do6s1yiwhmvxe"]
 
+[ext_resource type="Texture2D" uid="uid://b2k17mijlp0v2" path="res://Spaces/SpaceImages/Level1/concreteFloor.jpeg" id="1_hqemg"]
+
 [node name="Level1Start" type="Node2D" unique_id=1761580447]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=559274041]
-offset_right = 1151.0
-offset_bottom = 648.0
-
-[node name="Label" type="Label" parent="." unique_id=184124253]
-offset_left = 26.0
-offset_top = 176.0
-offset_right = 1175.0
-offset_bottom = 373.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 27
-text = "Parabens, voce chegou ao nivel 1, o armazem infinito!
-
-Infelizmente, nos nao implementamos o nivel 1 ainda.
-
-Na disciplina Optativa II, vamos implementar o nivel 1, para voce continuar jogando."
+[node name="Floor" type="Sprite2D" parent="." unique_id=508360112]
+texture_repeat = 2
+texture = ExtResource("1_hqemg")

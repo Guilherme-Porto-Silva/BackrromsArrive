@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://crg7sbggosix1"]
+
+[ext_resource type="Texture2D" uid="uid://mipfa4prye4y" path="res://Spaces/SpaceImages/Level1/rampaDecida.jpg" id="1_xqn4k"]
+[ext_resource type="Script" uid="uid://dgeb6lg31w2u6" path="res://Spaces/SpaceScripts/Room.gd" id="2_wv020"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
+size = Vector2(91, 1026)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmbf"]
+size = Vector2(871, 67)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g1bdw"]
+size = Vector2(872, 73)
+
+[node name="RampaDescida" type="Node2D" unique_id=324938304]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1307257660]
+texture = ExtResource("1_xqn4k")
+
+[node name="BordaEsquerda" type="StaticBody2D" parent="." unique_id=1370414703]
+position = Vector2(-480, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BordaEsquerda" unique_id=960036065]
+position = Vector2(4.5, 0)
+shape = SubResource("RectangleShape2D_5c1j0")
+
+[node name="BordaDireita" type="StaticBody2D" parent="." unique_id=1952733521]
+position = Vector2(480, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BordaDireita" unique_id=6707468]
+position = Vector2(4.5, 0)
+shape = SubResource("RectangleShape2D_5c1j0")
+
+[node name="Base" type="StaticBody2D" parent="." unique_id=1839757773]
+position = Vector2(0, 480)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Base" unique_id=186158747]
+position = Vector2(5.5, 0)
+shape = SubResource("RectangleShape2D_tnmbf")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=7756422]
+position = Vector2(0, 414)
+script = ExtResource("2_wv020")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2054511173]
+position = Vector2(5, -6.5)
+shape = SubResource("RectangleShape2D_g1bdw")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="player_walked_down_rampa"]

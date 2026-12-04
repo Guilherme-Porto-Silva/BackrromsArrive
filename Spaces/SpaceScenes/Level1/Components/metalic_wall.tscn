@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cgm2ne3umjhgm"]
+
+[ext_resource type="Texture2D" uid="uid://b0bj3x6abvblp" path="res://Spaces/SpaceImages/Level1/metalicWall.png" id="1_w1nek"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
+size = Vector2(1077, 935)
+
+[node name="MetalicWall" type="StaticBody2D" unique_id=744560351]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=602731325]
+texture = ExtResource("1_w1nek")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1392687317]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_5c1j0")

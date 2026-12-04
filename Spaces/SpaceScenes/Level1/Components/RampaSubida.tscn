@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cxk6s2mnv0lj1"]
+
+[ext_resource type="Texture2D" uid="uid://d2rtmgfutk1qk" path="res://Spaces/SpaceImages/Level1/rampaSubida.png" id="1_1wcb7"]
+[ext_resource type="Script" uid="uid://dgeb6lg31w2u6" path="res://Spaces/SpaceScripts/Room.gd" id="2_u78cg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5c1j0"]
+size = Vector2(69.449646, 1380)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmbf"]
+size = Vector2(489, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g1bdw"]
+size = Vector2(394, 57)
+
+[node name="RampaSubida" type="Node2D" unique_id=1948881986]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2059136437]
+texture = ExtResource("1_1wcb7")
+
+[node name="BordaEsquerda" type="StaticBody2D" parent="." unique_id=2102197345]
+position = Vector2(-275, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BordaEsquerda" unique_id=690886257]
+position = Vector2(-5.6999207, -35.713245)
+rotation = 0.06981316
+shape = SubResource("RectangleShape2D_5c1j0")
+
+[node name="BordaDireita" type="StaticBody2D" parent="." unique_id=1895088821]
+position = Vector2(275, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BordaDireita" unique_id=2135962425]
+position = Vector2(-5.6999207, -35.713245)
+rotation = -0.06981317
+shape = SubResource("RectangleShape2D_5c1j0")
+
+[node name="Topo" type="StaticBody2D" parent="." unique_id=633998369]
+position = Vector2(0, -712)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Topo" unique_id=1587810718]
+position = Vector2(1.5, -3)
+shape = SubResource("RectangleShape2D_tnmbf")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2129067594]
+position = Vector2(0, -664)
+script = ExtResource("2_u78cg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1826156174]
+position = Vector2(-5, -8.5)
+shape = SubResource("RectangleShape2D_g1bdw")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="player_walked_up_rampa"]
